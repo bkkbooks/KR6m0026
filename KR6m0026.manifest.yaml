@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6m0026_000.yaml, hash: 'sha256:7b195fbd84109ffbaa4f597f7a59a8f3ec578adb20721c39c4bdd3cffadc5980'}
-  - {seq: 1, filename: KR6m0026_001.yaml, hash: 'sha256:a74a7b1f6adde4583196b94fa81dc8d520265ed7a102ca1553092148593da5c3'}
+  - {seq: 1, filename: KR6m0026_001.yaml, hash: 'sha256:d9afff00fe675ea465d6b64aa8d3e48d0f473c762f4c62128ed2dffe0768d320'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6m0026_001.markers.yaml, hash: 'sha256:e0ce1fc8e5c6d1eae0d316882637f3c9ef3a9b65e30fdfced8ea451dd5a05452'}
+  - {seq: 0, role: markers, filename: assets/KR6m0026_000.markers.yaml, hash: 'sha256:1fb567b093c3fac367a569fde8937b236e30d4b959607d2f2597d0f45dd34117'}
+  - {seq: 1, role: markers, filename: assets/KR6m0026_001.markers.yaml, hash: 'sha256:b272cbbb538fe5eb5f5ddce6a53c251e5ecf44c5ae1e73708ae9884a7d999641'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 三論玄義
   type: juan
   level: 1
-hash: sha256:6ddf1cb7089ef3ac39cd02e361cf339ef645aa80bd7de2ddce44c6d822b5199b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:04a3b84183ed70f441eca8c6692b7cb05ac78344d5541954604cbc64b1d48268
